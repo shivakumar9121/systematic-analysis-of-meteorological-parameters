@@ -45,9 +45,3 @@ The project generates:
 - Feature importance analysis
 - Visualization of results
 
-## 📚 Reference
-This project is inspired by and based on the methodology from:
-
-https://github.com/Msalmandcu/systematic-analysis-of-meteorological-parameters
-
-This implementation is adapted and modified for academic learning and experimentation.
