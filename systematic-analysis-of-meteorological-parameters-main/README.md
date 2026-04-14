@@ -1,14 +1,53 @@
-# A Systematic Analysis of Meteorological Parameters in Predicting Rainfall Events
+# Meteorological Parameters Analysis for Rainfall Prediction
 
-With the spirit of reproducible research, this repository contains all the codes required to produce the results in the manuscript:
+## 📌 Project Overview
+This project focuses on analyzing meteorological parameters to understand and predict rainfall events. The objective is to study how different weather-related features influence rainfall and evaluate machine learning models for prediction.
 
-> M. S. Pathan, P. Nadella, Y. U. Haq, S. Chaudhury, J. Wu, A. Nag, and S. Dev. A Systematic Analysis of Meteorological Parameters in Predicting Rainfall Events. *IEEE Access*, 2025.
+## 🎯 Objective
+- Analyze meteorological datasets
+- Identify important features affecting rainfall
+- Apply machine learning models
+- Evaluate model performance using visualizations
 
-### Executive summary
-Rainfall prediction is considered as one of the most important tasks as it has a significant importance in different sectors mainly, agriculture. In this study, we have proposed a systematic methodology to analyze the effect of various meteorological parameters on the occurrence of rainfall.
+## 📊 Dataset
+The datasets used in this project include meteorological data from multiple regions such as:
+- USA
+- Canada
+- Dublin
 
-### Code
-All codes are written in `python3`.
-+ `./Scripts/Code_file.ipynb`: Computes all the figures and table in the manuscript.
-+ `./Datasets/`: Comprises all the datasets used. 
-+ `./Results/`: Comprises all the results presented in the manuscript. 
+These datasets contain weather parameters like temperature, humidity, pressure, etc.
+
+## ⚙️ Implementation
+All implementations are done using **Python 3**.
+
+### Main File:
+- `Scripts/Code_file.ipynb` → Main notebook for:
+  - Data preprocessing
+  - Feature analysis
+  - Model training
+  - Result visualization
+
+## 📁 Project Structure
+
+- `Datasets/` → Contains all datasets used
+- `Scripts/` → Contains implementation notebook
+- `Results/` → Contains output graphs and model results
+
+## 📈 Results
+The project generates:
+- Feature correlation graphs
+- Feature importance plots
+- Model comparison results (CNN, DNN, LSTM, KNN, SVM, etc.)
+
+## 🧠 Learning Outcomes
+- Understanding of meteorological data analysis
+- Machine learning model comparison
+- Feature importance analysis
+- Visualization of results
+
+## 📚 Reference
+This project is inspired by and based on the methodology from:
+
+https://github.com/Msalmandcu/systematic-analysis-of-meteorological-parameters
+
+This implementation is adapted and modified for academic learning and experimentation.
